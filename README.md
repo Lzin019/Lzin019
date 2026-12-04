@@ -42,8 +42,11 @@ Olá! Sou o **Luiz Felipe**, desenvolvedor em formação pelo **SENAI** com foco
 ## 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=lzin019&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Estatísticas do GitHub" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lzin019&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Linguagens mais usadas" />
+  <img height="170em" src="https://streak-stats.demolab.com?user=lzin019&theme=tokyonight&hide_border=true" alt="Sequência de contribuições no GitHub" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lzin019&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="Gráfico de atividade no GitHub" />
 </div>
 
 ---
