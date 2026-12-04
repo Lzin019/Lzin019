@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <!-- Descomente e adicione seu LinkedIn quando quiser:
-  <a href="https://www.linkedin.com/in/SEU-USUARIO/" target="_blank">
+  <a href="https://www.linkedin.com/in/SEU-LINKEDIN/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   -->
@@ -41,11 +41,9 @@ Olá! Sou o **Luiz Felipe**, desenvolvedor em formação pelo **SENAI** com foco
 
 ## 📊 Estatísticas no GitHub
 
-> *Substitua `SEU-USUARIO` pelo seu handle real do GitHub para ativar os cards abaixo.*
-
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Estatísticas do GitHub" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Linguagens mais usadas" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=lzin019&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Estatísticas do GitHub" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lzin019&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Linguagens mais usadas" />
 </div>
 
 ---
